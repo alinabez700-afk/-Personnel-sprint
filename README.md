@@ -1,6 +1,6 @@
 ﻿# Персонал+ — автотести продукту «Персонал+» (Команда E, ФБ-45, спринти 4–5)
 Дисципліна «Технології забезпечення якості програмних засобів», командний формат, спринти 4–5.
-Продукт: П3 «Персонал+» (slug `personal`). Demo: https://opensource-demo.orangehrmlive.com. Досьє якості: https://github.com/alinabez700-afk/-Personnel-sprint/tree/main/docs.
+Продукт: П3 «Персонал+» (slug `personal`). Demo: https://opensource-demo.orangehrmlive.com. Досьє якості: https://github.com/alinabez700-afk/-Personnel-sprint/tree/main/docs (спринт 1 — `docs/sprint1/`).
 
 ## Склад команди і ролі
 | ПІБ | GitHub | Роль С4 | Роль С5 |
@@ -50,7 +50,7 @@ docs/sprint4/                                    automation, coverage-matrix, ui
 - v2 — спринт 5: модуль `code/modules/personal/v2` (2.0.0), ті самі тести без змін: `cd code/modules/personal/v2 && mvn test -DexcludedGroups=none` → Tests run: 80, Failures: 4 (13.12.2026). Звіти — `docs/sprint5/surefire-v2/`.
 
 ## Спринт 5 — регресія і звіт про якість
-Досьє: [`docs/sprint5/`](docs/sprint5/README.md). **Рішення: NO-GO** — регресійний дефект BUG-013 (BL-40) відкритий, pass rate 89,9 % < 90 %.
+Досьє: [`docs/sprint5/`](docs/sprint5/README.md). **Рішення: NO-GO** — регресійний дефект BUG-013 (BL-40) відкритий; покриття вимог High 95,5 % < 100 % (S-20 без кейсу); pass rate 89,9 % < 90 %.
 | Артефакт | Файл |
 |---|---|
 | План регресії, критерії go/no-go | `docs/sprint5/regression-plan.md` |
